@@ -29,3 +29,6 @@ senha normal da conta.
 - **Form1** — interface (tabela, botões, campos de e-mail).
 
 Conceitos aplicados: encapsulamento, construtores, associação, responsabilidade única.
+
+## Vídeo
+Demonstração: https://youtu.be/1kt1lIfvD0s
