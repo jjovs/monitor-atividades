@@ -1,6 +1,6 @@
 # Monitor de Atividades (Time Tracker) — C# / Windows Forms
 
-Trabalho prático de Programação Orientada a Objetos — UNIFESP (BCT, ênfase em Ciência da Computação).
+Trabalho prático de Programação Orientada a Objetos — UNIFESP (BCT).
 
 Ferramenta de automonitoramento de produtividade: identifica a janela ativa a
 cada segundo, registra o tempo gasto em cada aplicativo e envia o relatório de
